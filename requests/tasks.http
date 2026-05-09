@@ -1,0 +1,31 @@
+GET http://localhost:3000/tasks
+
+### creating a new task
+
+POST http://localhost:3000/tasks
+content-type: application/json
+
+{
+  "name": "Creacion app de carrito de compras",
+  "description": "utilizando react para el frontend y nodejs para el backend"
+}
+
+### getting a specific task
+GET http://localhost:3000/tasks/
+### deleting a task
+
+DELETE http://localhost:3000/tasks/KDFfcwUoHP3usaiqiSWJe
+
+### updating a task
+
+PUT http://localhost:3000/tasks/UyWOM0ygjqUqhjVlzIfgn
+content-type: application/json
+
+{
+  "name": "Mi primer pagina web backend",
+  "description": "utilizando los modulos express y lowdb"
+}
+
+### total tasks
+
+GET http://localhost:3000/tasks/count

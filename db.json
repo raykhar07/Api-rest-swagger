@@ -1,0 +1,29 @@
+{
+  "tasks": [
+    {
+      "name": "Mi primer pagina web backend",
+      "description": "utilizando los modulos express y lowdb",
+      "id": "UyWOM0ygjqUqhjVlzIfgn"
+    },
+    {
+      "name": "Creacion de interfaz web",
+      "description": "utilizando figma para el diseño de la interfaz",
+      "id": "j9N-8ifXenvT8cZ-1qBGT"
+    },
+    {
+      "name": "pagina web de anime",
+      "description": "con figma y funciones de la app",
+      "id": "4VZqWZcMrQwzbxynk_ATn"
+    },
+    {
+      "name": "pagina de cosmeticos",
+      "description": "utilizando el roadmap fullstack de javascript",
+      "id": "LpSdl2lRH02AGR00KoCbn"
+    },
+    {
+      "name": "pagina de compras",
+      "description": "con react en vite",
+      "id": "o_98D--Su2jxfdAutz55T"
+    }
+  ]
+}
